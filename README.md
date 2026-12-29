@@ -40,6 +40,7 @@ Welcome to **Awesome Life**, a curated list of resources and links to help you l
 - [Headspace](https://www.headspace.com/) - Guided meditation and mindfulness exercises.
 - [Calm](https://www.calm.com/) - Resources for relaxation and stress reduction.
 - [Mindfulness Apps](mindfulness-apps.md) - Apps to help you incorporate mindfulness into your daily routine.
+- [Retreat Radar](https://retreatradar.xyz/guides/2027-opening-dates) - Free 2027 silent retreat opening dates and first timer checklist, plus a registration calendar.
 
 ## Learning and Education
 
